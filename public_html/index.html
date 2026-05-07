@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<!--25ВП1
+Черемушкин В.С.
+26 вариант
+4 лаба
+-->
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <title>Тест: Древнерусская литература</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" href="data:;base64, iVBORwOKGgo=">
+        <link rel="stylesheet" type="text/css" href="styles/styles.css">
+        <script src="scripts/scripts.js"></script>
+    </head>
+    <body>
+        <div class="top">
+            <h1>Лабораторная работа 4</h1>
+            <h2>Вариант 26</h2>
+        </div>
+        <div class="info">
+            Выполнил Черемушкин Владислав Сергеевич. 
+            Задание: Предмет «Литература». Тестирование по теме «Древнерусская 
+            литература». 
+        </div>
+        <div class="container">
+            <div id="startScreen">
+                <button type="button" id="startTest">Начать тест</button>
+            </div>
+            <div id="timer" style="display: none;">
+                Время: <span id="timeLeft">5:00</span>
+            </div>
+            <form id="litTest" style="display: none;">
+                <div class="question">
+                    <p>1. Какое произведение считается первым памятником древнерусской литературы?</p>
+                    <label><input type="radio" name="q1" value="a"> «Повесть временных лет»</label>
+                    <label><input type="radio" name="q1" value="b"> «Слово о полку Игореве»</label>
+                    <label><input type="radio" name="q1" value="c"> «Поучение Владимира Мономаха»</label>
+                </div>
+                <div class="question">
+                    <p>2. Кто является автором «Слова о полку Игореве»?</p>
+                    <select name="q2">
+                        <option value="">Выберите вариант</option>
+                        <option value="a">Неизвестный автор</option>
+                        <option value="b">Нестор</option>
+                        <option value="c">Владимир Мономах</option>
+                    </select>
+                </div>
+                <div class="question">
+                    <p>3. Какие произведения относятся к древнерусской литературе? (выберите все подходящие)</p>
+                    <label><input type="checkbox" name="q3" value="a"> «Повесть о Петре и Февронии Муромских»</label>
+                    <label><input type="checkbox" name="q3" value="b"> «Евгений Онегин»</label>
+                    <label><input type="checkbox" name="q3" value="c"> «Житие Бориса и Глеба»</label>
+                    <label><input type="checkbox" name="q3" value="d"> «Сказание о Мамаевом побоище»</label>
+                </div>
+                <div class="question">
+                    <p>4. Как называется древнейший летописный свод, составленный в начале XII века?</p>
+                    <input type="text" name="q4" placeholder="Введите ответ...">
+                </div>
+                <div class="question">
+                    <p>5. Какой жанр преобладал в древнерусской литературе?</p>
+                    <label><input type="radio" name="q5" value="a"> Роман</label>
+                    <label><input type="radio" name="q5" value="b"> Летопись</label>
+                    <label><input type="radio" name="q5" value="c"> Комедия</label>
+                </div>
+                <div class="question">
+                    <p>6. Кто был первым летописцем?</p>
+                    <select name="q6">
+                        <option value="">Выберите вариант</option>
+                        <option value="a">Никон</option>
+                        <option value="b">Нестор</option>
+                        <option value="c">Сильвестр</option>
+                    </select>
+                </div>
+                <div class="question">
+                    <p>7. Какие жанры относятся к древнерусской литературе? (выберите все подходящие)</p>
+                    <label><input type="checkbox" name="q7" value="a"> «Житие»</label>
+                    <label><input type="checkbox" name="q7" value="b"> «Поэма»</label>
+                    <label><input type="checkbox" name="q7" value="c"> «Апокриф»</label>
+                    <label><input type="checkbox" name="q7" value="d"> «Поучение»</label>
+                </div>
+                <div class="question">
+                    <p>8. Какой жанр представляет собой жизнеописание святого?</p>
+                    <input type="text" name="q8" placeholder="Введите ответ...">
+                </div>
+                <button type="button" id="checkAnswers">Проверить ответы</button>
+            </form>
+            <div id="resultsTableContainer" style="display: none;">
+                <table id="resultsTable" border="1">
+                    <thead>
+                        <tr>
+                            <th>№ вопроса</th>
+                            <th>Ответ пользователя</th>
+                            <th>Правильный ответ</th>
+                        </tr>
+                    </thead>
+                    <tbody id="resultsTableBody">
+                        <!-- Строки таблицы будут добавляться через JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+            <button type="button" id="resetTest" style="display: none;">Начать тест заново</button>
+            <div id="result"></div>
+        </div>
+    </body>
+</html>
